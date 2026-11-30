@@ -1,32 +1,27 @@
 
-#3 ____________-WAP to find factorial of N 
+#4 _________________________________________________________ WAP to convert USDT TO PKR
+
+
+def calc_con(x):
+	n = (x*277.83)
+	print(x , "dollar in pkr will be = " , n)
+
+calc_con(3)
 
 
 
 
-
-def calc_fact(n):
-	fact = 1
-	for i in range(1 , n+1):
-	    fact *= i
-	print(fact)
-
-calc_fact(3)
+#3 _________________________________________________________ WAP to find factorial of N 
 
 
 
+# def calc_fact(n):
+# 	fact = 1
+# 	for i in range(1 , n+1):
+# 	    fact *= i
+# 	print(fact)
 
-
-
-
-
-
-
-
-
-
-
-
+# calc_fact(3)
 
 
 
