@@ -1,18 +1,17 @@
 
 #3 ____________-WAP to find factorial of N 
 
-input = int(input("write a number " , ))
-print(input)
 
 
-c = input
+
 
 def calc_fact(n):
-	n = (input*input)
-	print(n)
+	fact = 1
+	for i in range(1 , n+1):
+	    fact *= i
+	print(fact)
 
-
-calc_fact(c)
+calc_fact(3)
 
 
 
