@@ -1,3 +1,21 @@
+#5 _____________________--- WAP to return its number type 
+
+input = int(input("write a number" , ))
+x = input
+
+def calc_type(number):
+	if number % 2 == 0:
+		return "even"
+	else:
+		return "oddd"
+    
+
+print(calc_type(x))
+
+
+
+
+
 
 #4 _________________________________________________________ WAP to convert USDT TO PKR
 
