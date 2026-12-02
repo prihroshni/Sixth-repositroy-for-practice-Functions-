@@ -2,17 +2,13 @@
 
 #----------------------------- second method 
 
-list = [2,555,777,222,999,333,7777,222]
+def print_list(list , idx):
+	if(idx == len(list)):
+		return
+	print(list[idx])
+	print_list(list, idx+1)
 
-
-def write(a):
-	if(index == len(list):
-		return "0":
-	else:
-	write len(a) + 1
-
-
-print(write(list))
+print(print_list((1,2,3,4,5,21,44) , 0))
 
 
 
