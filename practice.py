@@ -1,19 +1,19 @@
-# 7 _____________________________ WAP recursive funcation to print all elements in list 
+7 _____________________________ WAP recursive funcation to print all elements in list 
 
 
 
 #----------------------------- third method 
 #adding index here 
 
-def print_list(list , idx= 0):
-	if idx == len(list):
-		return
-	print(list[idx])
-	print_list(list, idx + 1)
+# def print_list(list , idx= 0):
+# 	if idx == len(list):
+# 		return
+# 	print(list[idx])
+# 	print_list(list, idx + 1)
 
-a = [1,23,555,222,876,2345,333,666]
+# a = [1,23,555,222,876,2345,333,666]
 
-print_list(a)
+# print_list(a)
 
 
 #----------------------------- second method 
