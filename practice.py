@@ -6,10 +6,14 @@ list = [2,555,777,222,999,333,7777,222]
 
 
 def write(a):
-	if(idx == 0):
-		a + 1 
+	if(index == len(list):
+		return "0":
+	else:
+	write len(a) + 1
+
 
 print(write(list))
+
 
 
 
