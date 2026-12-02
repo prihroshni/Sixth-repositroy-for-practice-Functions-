@@ -13,11 +13,42 @@
 # show(n)
 
 
-def show(n):
-	if(n == 0):
-		return
-	print(n)
-	show(n-1)
-	print("end")
+# recursion _------------------------ 
+# def show(n):
+# 	if(n == 0):
+# 		return
+# 	print(n)
+# 	show(n-1)
+# 	print("end")
 
-show(3)
+# show(3)
+
+
+# recursion  in factorial ------------------------------------- 
+
+def fact(n):
+	if(n == 0 or n == 1):
+		return 1 
+	else:
+		return n * fact(n-1)
+
+
+print(fact(3))
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
