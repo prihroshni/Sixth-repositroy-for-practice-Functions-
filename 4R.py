@@ -24,21 +24,26 @@
 # show(3)
 
 
-# recursion  in factorial ------------------------------------- 
+# # recursion  in factorial ------------------------------------- 
 
-def fact(n):
-	if(n == 0 or n == 1):
-		return 1 
+# def fact(n):
+# 	if(n == 0 or n == 1):
+# 		return 1 
+# 	else:
+# 		return n * fact(n-1)
+
+
+# print(fact(4)) 
+
+
+def sum(n):
+	if(n == 1):
+		return 1
 	else:
-		return n * fact(n-1)
+		return n + sum(n-1)
 
 
-print(fact(4)) 
-
-
-
-
-
+print(sum(5))
 
 
 

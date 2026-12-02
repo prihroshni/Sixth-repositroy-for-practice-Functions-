@@ -1,3 +1,19 @@
+
+#6 WAP sum of first N NATURAL numbers 
+
+
+def calc_sum(n):
+	
+
+
+
+
+
+
+# last ---------------------------------
+
+
+
 #5 _____________________--- WAP to return its number type 
 
 # input = int(input("write a number" , ))
