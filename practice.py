@@ -1,12 +1,53 @@
+# 7 _____________________________ WAP recursive funcation to print all elements in list 
 
-#6 WAP sum of first N NATURAL numbers 
+#----------------------------- second method 
 
-
-def calc_sum(n):
-	
-
+list = [2,555,777,222,999,333,7777,222]
 
 
+def write(a):
+	if(idx == 0):
+		a + 1 
+
+print(write(list))
+
+
+
+#_____________________________first method 
+
+# list = [2,555,777,222,999,333,7777,222]
+
+# def write(a):
+# 	print(a)
+
+# (write(list))
+
+
+
+#---------------6 WAP sum of first N NATURAL numbers
+
+
+#----------------------------- second method 
+
+# def calc_sum(n):
+# 	if(n == 0):
+# 		return 0
+# 	return calc_sum(n-1) + n 
+
+# print(calc_sum(3))
+
+
+
+#_____________________________first method 
+
+# def sum(n):
+# 	if(n == 1):
+# 		return 1
+# 	else:
+# 		return n + sum(n-1)
+
+
+# print(sum(6))
 
 
 
