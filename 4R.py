@@ -18,5 +18,6 @@ def show(n):
 		return
 	print(n)
 	show(n-1)
+	print("end")
 
 show(3)
